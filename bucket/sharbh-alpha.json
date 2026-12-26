@@ -1,0 +1,34 @@
+{
+  "version": "0.0.1",
+  "description": "Modular pure-Rust Agentic Development Environment (CLI and TUI)",
+  "homepage": "https://sharbh.dev",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r2/sharbh-cli-v0.0.1-x86_64-pc-windows-msvc.zip",
+      "hash": "871bdd7162eb4a78662659bf25b1f7130a0c77c6c130925940d9e8912d257dba",
+      "bin": ["srxd.exe", "srx-proxy.exe", "srx-jail.exe", "srx-pty.exe", "srx-llm.exe", "srx-agent.exe", "srx-oracle.exe", "srx-lint.exe", "srx.exe"]
+    },
+    "arm64": {
+      "url": "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r2/sharbh-cli-v0.0.1-aarch64-pc-windows-msvc.zip",
+      "hash": "8d8da16b453863c99ed3906c9aa1f33f204243cc786cc79f080962cad0b5479d",
+      "bin": ["srxd.exe", "srx-proxy.exe", "srx-jail.exe", "srx-pty.exe", "srx-llm.exe", "srx-agent.exe", "srx-oracle.exe", "srx-lint.exe", "srx.exe"]
+    }
+  },
+  "checkver": {
+    "github": "https://github.com/SharbhDev/sharbh"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/SharbhDev/sharbh/releases/download/v$version/sharbh-cli-v$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/SharbhDev/sharbh/releases/download/v$version/sharbh-cli-v$version-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS"
+    }
+  }
+}
