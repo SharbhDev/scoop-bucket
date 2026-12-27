@@ -5,14 +5,14 @@
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r2/sharbh-cli-v0.0.1-x86_64-pc-windows-msvc.zip",
-      "hash": "871bdd7162eb4a78662659bf25b1f7130a0c77c6c130925940d9e8912d257dba",
-      "bin": ["srxd.exe", "srx-proxy.exe", "srx-jail.exe", "srx-pty.exe", "srx-llm.exe", "srx-agent.exe", "srx-oracle.exe", "srx-lint.exe", "srx.exe"]
+      "url": "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r6/sharbh-cli-v0.0.1-x86_64-pc-windows-msvc.zip",
+      "hash": "dd146f424cf8cc71c111024bc9691895fbf24e97b50e669386ede318ebdad9e8",
+      "bin": ["srxd.exe", "srx-proxy.exe", "srx-jail.exe", "srx-pty.exe", "srx-llm.exe", "srx-agent.exe", "srx-oracle.exe", "srx-lint.exe", "srx-wasm.exe", "srx.exe"]
     },
     "arm64": {
-      "url": "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r2/sharbh-cli-v0.0.1-aarch64-pc-windows-msvc.zip",
-      "hash": "8d8da16b453863c99ed3906c9aa1f33f204243cc786cc79f080962cad0b5479d",
-      "bin": ["srxd.exe", "srx-proxy.exe", "srx-jail.exe", "srx-pty.exe", "srx-llm.exe", "srx-agent.exe", "srx-oracle.exe", "srx-lint.exe", "srx.exe"]
+      "url": "https://github.com/SharbhDev/sharbh/releases/download/v0.0.1-r6/sharbh-cli-v0.0.1-aarch64-pc-windows-msvc.zip",
+      "hash": "fce0894d0595523af9865c791609aee435196657cacf08a5decaacdb3e896ffd",
+      "bin": ["srxd.exe", "srx-proxy.exe", "srx-jail.exe", "srx-pty.exe", "srx-llm.exe", "srx-agent.exe", "srx-oracle.exe", "srx-lint.exe", "srx-wasm.exe", "srx.exe"]
     }
   },
   "checkver": {
