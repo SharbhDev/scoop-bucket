@@ -2,7 +2,7 @@
 version = 1
 SPDX-PackageName = "sharbh-scoop-bucket"
 SPDX-PackageSupplier = "Sarvex Jatasra <sarvex.jatasra@gmail.com>"
-SPDX-PackageDownloadLocation = "https://github.com/SharbhDev/scoop-bucket"
+SPDX-PackageDownloadLocation = "https://github.com/Tantrh/scoop-bucket"
 
 [[annotations]]
 path = [
