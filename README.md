@@ -4,7 +4,7 @@
 * **Status:** Active
 * **Standard:** ASD-STE100 Issue 9
 
-This repository hosts official Scoop manifests for the Sharbh Trinity on Windows (`x86_64` and `arm64`): [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), and [Prangri](https://github.com/Tantrh/prangri).
+This repository hosts official Scoop manifests on Windows (`x86_64` and `arm64`) for [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), [Prangri](https://github.com/Tantrh/prangri), and [Mandrh](https://github.com/Tantrh/mandrh).
 
 ## Install
 
@@ -44,11 +44,23 @@ Install Prangri (alpha channel):
 scoop install sharbh/prangri-alpha
 ```
 
+Install Mandrh (stable channel):
+
+```powershell
+scoop install sharbh/mandrh
+```
+
+Install Mandrh (alpha channel):
+
+```powershell
+scoop install sharbh/mandrh-alpha
+```
+
 ## Verify Releases
 
 Each GitHub release includes `SHA256SUMS`, `SHA256SUMS.sig`, and GitHub build-provenance attestations.
 
-Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, or `sarvex@prangri`:
+Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, `sarvex@prangri`, or `sarvex@mandrh`:
 
 ```powershell
 Get-Content SHA256SUMS -Raw | ssh-keygen -Y verify -f allowed_signers -I sarvex@sharbh -n file -s SHA256SUMS.sig
@@ -65,7 +77,7 @@ gh attestation verify <file> --owner Tantrh
 Run the pure-Rust sync command from `Tantrh/sharbh` after each release:
 
 ```powershell
-cargo xtask release publish-taps --repo <sharbh|shulni|prangri> --tag <v...>
+cargo xtask release publish-taps --repo <sharbh|shulni|prangri|mandrh> --tag <v...>
 ```
 
 ## License
