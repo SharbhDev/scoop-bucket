@@ -4,7 +4,7 @@
 * **Status:** Active
 * **Standard:** ASD-STE100 Issue 9
 
-This repository hosts official Scoop manifests on Windows (`x86_64` and `arm64`) for [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), [Prangri](https://github.com/Tantrh/prangri), and [Mandrh](https://github.com/Tantrh/mandrh).
+This repository hosts official Scoop manifests on Windows (`x86_64` and `arm64`) for [Sharbh](https://github.com/Tantrh/sharbh), [Shulni](https://github.com/Tantrh/shulni), [Prangri](https://github.com/Tantrh/prangri), [Mandrh](https://github.com/Tantrh/mandrh), [Gateway](https://github.com/Tantrh/gateway), [Hub](https://github.com/Tantrh/hub), and [CageBench](https://github.com/Tantrh/cagebench).
 
 ## Install
 
@@ -56,11 +56,41 @@ Install Mandrh (alpha channel):
 scoop install sharbh/mandrh-alpha
 ```
 
+Install Gateway:
+
+```powershell
+scoop install sharbh/srx-gateway
+```
+
+Install Hub (stable channel):
+
+```powershell
+scoop install sharbh/srx-hub
+```
+
+Install Hub (alpha channel):
+
+```powershell
+scoop install sharbh/srx-hub-alpha
+```
+
+Install CageBench (stable channel):
+
+```powershell
+scoop install sharbh/cagebench
+```
+
+Install CageBench (alpha channel):
+
+```powershell
+scoop install sharbh/cagebench-alpha
+```
+
 ## Verify Releases
 
 Each GitHub release includes `SHA256SUMS`, `SHA256SUMS.sig`, and GitHub build-provenance attestations.
 
-Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, `sarvex@prangri`, or `sarvex@mandrh`:
+Verify the checksum signature with OpenSSH and `.srx/allowed_signers` from `Tantrh/sharbh`. Use principal `sarvex@sharbh`, `sarvex@shulni`, `sarvex@prangri`, `sarvex@mandrh`, `sarvex@gateway`, `sarvex@hub`, or `sarvex@cagebench`:
 
 ```powershell
 Get-Content SHA256SUMS -Raw | ssh-keygen -Y verify -f allowed_signers -I sarvex@sharbh -n file -s SHA256SUMS.sig
@@ -77,7 +107,7 @@ gh attestation verify <file> --owner Tantrh
 Run the pure-Rust sync command from `Tantrh/sharbh` after each release:
 
 ```powershell
-cargo xtask release publish-taps --repo <sharbh|shulni|prangri|mandrh> --tag <v...>
+cargo xtask release publish-taps --repo <sharbh|shulni|prangri|mandrh|gateway|hub|cagebench> --tag <v...>
 ```
 
 ## License
