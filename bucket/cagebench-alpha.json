@@ -1,0 +1,29 @@
+{
+  "version": "0.0.3",
+  "description": "Open-source ADE default confinement and MCP boundary benchmark",
+  "homepage": "https://tantrh.com",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Tantrh/cagebench/releases/download/v0.0.3-r1/cagebench-v0.0.3-x86_64-pc-windows-msvc.zip",
+      "hash": "d03681cf21d7f6a45e36f4bb06c04185874775c88452394b952b6b6756e10b00"
+    },
+    "arm64": {
+      "url": "https://github.com/Tantrh/cagebench/releases/download/v0.0.3-r1/cagebench-v0.0.3-aarch64-pc-windows-msvc.zip",
+      "hash": "c2ad33a962d761914419654deac7b930444af84ba36c98de93ef9fcfa182b75c"
+    }
+  },
+  "bin": [
+    "bin/cagebench.exe"
+  ],
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Tantrh/cagebench/releases/download/v$version/cagebench-v$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/Tantrh/cagebench/releases/download/v$version/cagebench-v$version-aarch64-pc-windows-msvc.zip"
+      }
+    }
+  }
+}
